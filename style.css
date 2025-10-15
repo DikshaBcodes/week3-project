@@ -97,6 +97,7 @@
   min-height: 100vh;
   background: url(https://images.unsplash.com/photo-1518976024611-28bf4b48222e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=385);
   padding: 10px;
+  background-size: cover;
     
 }
 
@@ -178,7 +179,7 @@ ul li::before {
 }
 
 ul li.checked {
-  color:white;
+  color: #555;
   text-decoration: line-through;
 }
 
